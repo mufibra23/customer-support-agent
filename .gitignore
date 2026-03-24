@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/mock_db.json
+.pytest_cache/

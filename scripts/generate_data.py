@@ -7,6 +7,8 @@ from pathlib import Path
 
 from faker import Faker
 
+import utils.transport
+import utils.session
 fake = Faker()
 Faker.seed(42)
 random.seed(42)
